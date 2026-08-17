@@ -1,0 +1,22 @@
+{
+  "$schema": "https://open-design.ai/schemas/plugin.v1.json",
+  "specVersion": "1.0.0",
+  "name": "sye-hms-design-language-skill-msxrpbve",
+  "title": "SYE HMS design-language skill",
+  "version": "0.1.0",
+  "description": "--- name: sye-hms-design-language description: Apply the source-backed SYE HMS visual language and page patterns to healthcare operations UI while preserving Patient context, task execution, permissions, and responsive w",
+  "od": {
+    "kind": "skill",
+    "taskKind": "new-generation",
+    "context": {
+      "skills": [
+        {
+          "path": "./SKILL.md"
+        }
+      ]
+    },
+    "capabilities": [
+      "prompt:inject"
+    ]
+  }
+}
